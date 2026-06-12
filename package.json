@@ -1,0 +1,17 @@
+{
+    "name": "backend",
+    "version": "1.0.0",
+    "description": "",
+    "main": "server.js",
+    "scripts": {
+        "start": "node .\\backend\\server.js"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.17.1",
+        "cors": "^2.8.5",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    }
+}
